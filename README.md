@@ -135,20 +135,3 @@ Close-up of the new row and its saved form values.
 Close-up of the completed row and updated progress counts.
 
 </details>
-
-<details>
-<summary>Course syllabus screenshots</summary>
-
-![Course overview and what the coursework covers](docs/screenshots/syllabus/DAT1080P-syllabus-page-1.png)
-
-Course overview and what the coursework covers.
-
-![Course requirements, assessment criteria and reading list](docs/screenshots/syllabus/DAT1080P-syllabus-page-2.png)
-
-Course requirements, assessment criteria and reading list.
-
-![The rest of the software list](docs/screenshots/syllabus/DAT1080P-syllabus-page-3.png)
-
-The rest of the software list.
-
-</details>
