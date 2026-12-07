@@ -1,0 +1,17 @@
+.root { -fx-font-family: "Segoe UI", sans-serif; -fx-font-size: 13px; -fx-background-color: #f2f5fa; -fx-text-fill: #192c43; }
+.heading { -fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #172d4a; }
+.subheading { -fx-font-size: 18px; -fx-font-weight: bold; }
+.card { -fx-background-color: white; -fx-background-radius: 8; -fx-padding: 12 18; -fx-border-color: #dce4ef; -fx-border-radius: 8; }
+.metric { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #225ea8; }
+.editor { -fx-background-color: white; }
+.split-pane { -fx-background-color: transparent; -fx-padding: 0; }
+.button { -fx-cursor: hand; -fx-padding: 7 11; }
+.primary { -fx-background-color: #245da8; -fx-text-fill: white; -fx-font-weight: bold; }
+.danger { -fx-text-fill: #9d2933; }
+.muted { -fx-text-fill: #57677c; -fx-font-size: 11px; }
+.table-row-cell.overdue-row { -fx-background-color: #fff0ec; }
+.table-row-cell.completed-row { -fx-background-color: #edf7f0; }
+.table-row-cell:selected { -fx-background-color: #265c9e; }
+.table-row-cell:selected .text { -fx-fill: white; }
+.table-view { -fx-border-color: #dce4ef; }
+.progress-bar .bar { -fx-background-color: #28765c; }
